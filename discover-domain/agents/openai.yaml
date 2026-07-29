@@ -1,0 +1,4 @@
+interface:
+  display_name: "领域认知探路"
+  short_description: "建立可验证的领域认知，并向 Compound 交接事实、假设和缺口"
+  default_prompt: "使用 $discover-domain 梳理这个陌生领域，并生成可供 Compound 后续流程使用的认知交接块。"

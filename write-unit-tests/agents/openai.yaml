@@ -1,0 +1,4 @@
+interface:
+  display_name: "单元测试规划与实现"
+  short_description: "补充纯逻辑单元测试，并向 Compound 返回可追踪的验证证据"
+  default_prompt: "使用 $write-unit-tests 补充高价值单元测试，并输出可供 Compound 继续处理的验证证据。"

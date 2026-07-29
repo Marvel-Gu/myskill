@@ -1,0 +1,4 @@
+interface:
+  display_name: "集成测试规划与实现"
+  short_description: "验证真实组件链路，并向 Compound 返回可追踪的集成证据"
+  default_prompt: "使用 $write-integration-tests 验证核心组件链路，并输出可供 Compound 继续处理的集成证据。"

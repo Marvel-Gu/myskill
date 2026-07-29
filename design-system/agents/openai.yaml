@@ -1,0 +1,4 @@
+interface:
+  display_name: "系统架构设计"
+  short_description: "独立设计系统架构，并向 ce-plan 交付决策、约束、风险和测试义务"
+  default_prompt: "使用 $design-system 生成架构决策包，供 Compound 的 ce-plan 继续形成实施计划。"
